@@ -403,7 +403,7 @@ MainView {
 
             Dialog {
                 id: dialogueCopy
-                title: "Copied"
+                title: i18n.tr("Copied")
 
                 Label {
                     text: i18n.tr("You copied a command to your clipboard. You can now paste and use it in the terminal app.")
