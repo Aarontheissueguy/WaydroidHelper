@@ -164,7 +164,7 @@ Page {
 
         Dialog {
             id: dialogueInstall
-            title: "Disclaimer!"
+            title: i18n.tr("Disclaimer!")
 
             Label {
                 text: i18n.tr("You are about to use an experimental Waydroid installer! <br> You can check if your device is supported on <a href=\"https://devices.ubuntu-touch.io\">https://devices.ubuntu-touch.io</a>") + i18n.tr(" <br><br> There is absolutely no warranty for this to work! Do not use this installer if you dont want to risk to brick your device permenantly (,which is highly unlikely though)!")
@@ -193,7 +193,7 @@ Page {
 
         Dialog {
             id: dialogueMustUpgrade
-            title: "You must upgrade!"
+            title: i18n.tr("You must upgrade!")
 
             Label {
 		    text: i18n.tr("Your device needs Android 14+ images for Waydroid to work but the currently installed Ubuntu Touch build doesn't support them. <br><br> Please upgrade to 24.04-2.1 or above (alternatively switch to 24.04-2.x daily update channel) and try again!")
@@ -215,7 +215,7 @@ Page {
 
         Dialog {
             id: dialogueCustom
-            title: "Disclaimer!"
+            title: i18n.tr("Disclaimer!")
 
             Label {
                 text: i18n.tr("Waydroid doesn't support OTAs for Android versions past 13 just yet. Your device can still run unofficial Android 16 images (with some additional bugs) from <a href=\"https://volla.tech/filedump/waydroid-16\">https://volla.tech/filedump/waydroid-16</a> which Waydroid Helper can setup (excluding GAPPS). <br><br> Keep in mind currently you must also add the \"Waydroid Stop app\" icon to your drawer; Waydroid sessions are still left running in the background despite the window being visually closed, and the UI cannot be brought back up conveniently otherwise afterward. <br><br> Do you want to continue?")
@@ -260,7 +260,7 @@ Page {
 
         Dialog {
             id: gappsPrompt
-            title: "Google Apps"
+            title: i18n.tr("Google Apps")
 
             Label {
                 text: i18n.tr("You can install a special version of Waydroid that comes with google apps. (I personally do not recommend this as it will result in worse privacy.)")
