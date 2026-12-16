@@ -117,10 +117,18 @@ MainView {
 
                 ListItem {
                     Label {
-                        anchors.centerIn: parent
+                        anchors {
+                            left: parent.left
+                            right: parent.right
+                            verticalCenter: parent.verticalCenter
+                            margins: units.gu(2)
+                        }
+                        horizontalAlignment: Text.AlignHCenter
                         text: i18n.tr("Install Waydroid 📲>")
-                        font.pointSize: 35
-                        wrapMode: Text.WordWrap
+                        font.pixelSize: units.gu(2.6)
+                        minimumPixelSize: units.gu(1.7)
+                        fontSizeMode: Text.HorizontalFit
+                        elide: Text.ElideRight
                     }
 
                     onClicked: {
@@ -130,10 +138,18 @@ MainView {
 
                 ListItem {
                     Label {
-                        anchors.centerIn: parent
+                        anchors {
+                            left: parent.left
+                            right: parent.right
+                            verticalCenter: parent.verticalCenter
+                            margins: units.gu(2)
+                        }
+                        horizontalAlignment: Text.AlignHCenter
                         text: i18n.tr("Show/Hide apps 🙈>")
-                        font.pointSize: 35
-                        wrapMode: Text.WordWrap
+                        font.pixelSize: units.gu(2.6)
+                        minimumPixelSize: units.gu(1.7)
+                        fontSizeMode: Text.HorizontalFit
+                        elide: Text.ElideRight
                     }
 
                     onClicked: {
@@ -144,10 +160,18 @@ MainView {
 
                 ListItem {
                     Label {
-                        anchors.centerIn: parent
+                        anchors {
+                            left: parent.left
+                            right: parent.right
+                            verticalCenter: parent.verticalCenter
+                            margins: units.gu(2)
+                        }
+                        horizontalAlignment: Text.AlignHCenter
                         text: i18n.tr("Waydroid Stop app 🛑>")
-                        font.pointSize: 35
-                        wrapMode: Text.WordWrap
+                        font.pixelSize: units.gu(2.6)
+                        minimumPixelSize: units.gu(1.7)
+                        fontSizeMode: Text.HorizontalFit
+                        elide: Text.ElideRight
                     }
 
                     onClicked: {
@@ -157,10 +181,18 @@ MainView {
 
                 ListItem {
                     Label {
-                        anchors.centerIn: parent
+                        anchors {
+                            left: parent.left
+                            right: parent.right
+                            verticalCenter: parent.verticalCenter
+                            margins: units.gu(2)
+                        }
+                        horizontalAlignment: Text.AlignHCenter
                         text: i18n.tr("Waydroid Help ❓>")
-                        font.pointSize: 35
-                        wrapMode: Text.WordWrap
+                        font.pixelSize: units.gu(2.6)
+                        minimumPixelSize: units.gu(1.7)
+                        fontSizeMode: Text.HorizontalFit
+                        elide: Text.ElideRight
                     }
 
                     onClicked: {
@@ -170,10 +202,18 @@ MainView {
 
                 ListItem {
                     Label {
-                        anchors.centerIn: parent
+                        anchors {
+                            left: parent.left
+                            right: parent.right
+                            verticalCenter: parent.verticalCenter
+                            margins: units.gu(2)
+                        }
+                        horizontalAlignment: Text.AlignHCenter
                         text: i18n.tr("Uninstall Waydroid 🗑>")
-                        font.pointSize: 35
-                        wrapMode: Text.WordWrap
+                        font.pixelSize: units.gu(2.6)
+                        minimumPixelSize: units.gu(1.7)
+                        fontSizeMode: Text.HorizontalFit
+                        elide: Text.ElideRight
                     }
 
                     onClicked: {
